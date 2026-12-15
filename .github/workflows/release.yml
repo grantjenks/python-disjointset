@@ -41,6 +41,7 @@ jobs:
     # Wait for all platforms to build, then publish wheels and a source distribution.
     needs: build_wheels
     runs-on: ubuntu-latest
+    environment: pypi
     permissions:
       id-token: write
 
