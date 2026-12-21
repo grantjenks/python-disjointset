@@ -9,29 +9,28 @@ on:
 jobs:
   tox:
     strategy:
+      fail-fast: false
       matrix:
         include:
-          - env: py38
-            python-version: 3.8
-          - env: py39
-            python-version: 3.9
-          - env: py310
-            python-version: '3.10'
           - env: py311
             python-version: 3.11
           - env: py312
             python-version: 3.12
           - env: py313
             python-version: 3.13
+          - env: py314
+            python-version: '3.14'
+          - env: py315
+            python-version: '3.15'
           - env: lint
-            python-version: 3.13
+            python-version: '3.13'
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       
       - name: Set up Python ${{ matrix.python-version }}
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
 
