@@ -4,3 +4,6 @@ env3/
 
 *.so
 *.pyc
+
+# Sphinx build output
+/docs/_build/

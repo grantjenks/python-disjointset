@@ -34,6 +34,7 @@ setup(
     author='Grant Jenks',
     author_email='grant.jenks@gmail.com',
     url='https://github.com/grantjenks/python-disjointset',
+    project_urls={'Documentation': 'https://grantjenks.com/docs/fastdisjointset/'},
     license='Apache 2.0',
     classifiers=[
         'Development Status :: 5 - Production/Stable',

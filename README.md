@@ -1,5 +1,7 @@
 # disjointset
 
+[Read the FastDisjointSet guide](https://grantjenks.com/docs/fastdisjointset/) for examples and the API reference.
+
 disjointset is a high-performance C extension module for Python that implements the union–find (disjoint set) data structure. Designed with versatility in mind, the module provides two primary variants of the disjoint set abstraction:
 
 - **StaticDisjointSet:**
@@ -147,6 +149,14 @@ To develop and test fastdisjointset locally:
    ```
 
 This project leverages GitHub Actions for continuous integration, which runs tests across multiple Python versions and operating systems, checks linting using ruff, and builds wheels for distribution.
+
+## Documentation
+
+Build the documentation from this checkout with Sphinx and GJTheme:
+
+```bash
+uv run --no-project --python 3.13 --with sphinx==8.2.3 --with gjtheme==1.1.0 sphinx-build -W -b html docs docs/_build/html
+```
 
 ## License
 
